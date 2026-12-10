@@ -30,7 +30,7 @@ PSD 单位为 g²/Hz，频率间隔为 2 Hz。20–1000 Hz 文件包含 491 个�
 
 ## 原始时域 LDSF
 
-4 个 LDSF 作为 Release 附件分发，不进入普通 Git 历史。**当前状态：待上传，尚无可用的 Release 下载链接。**
+4 个 LDSF 作为 Release 附件分发，不进入普通 Git 历史。**已上传并发布：[下载 v1.0.0 原始 LDSF 附件](https://github.com/honhai123/cabin_dataset/releases/tag/v1.0.0)。**
 
 | 原始文件 | 对应目录 | 字节数 |
 |---|---|---:|
@@ -39,10 +39,10 @@ PSD 单位为 g²/Hz，频率间隔为 2 Hz。20–1000 Hz 文件包含 491 个�
 | Random_Y_3.ldsf | band_20_2000/run_1 | 541777920 |
 | Random_Y_4.ldsf | band_20_2000/run_2 | 497332224 |
 
-上传后应将 LDSF 放回相应试验目录的 `time_signal/` 下。LDSF 是专有二进制格式，通常需 Testlab 或兼容软件读取；当前研究代码使用相应的 TXT 导出文件。
+下载后应将 LDSF 放回相应试验目录的 `time_signal/` 下。LDSF 是专有二进制格式，通常需 Testlab 或兼容软件读取；当前研究代码使用相应的 TXT 导出文件。
 
 ## 完整性与范围
 
-`manifest.json` 列出 12 个非 TXT 原始文件的相对路径、字节数、SHA-256 和预定存储方式。清单中的 LDSF 记录用于核对本地原始数据，**不表示附件已经上线**。
+`manifest.json` 列出 12 个非 TXT 原始文件的相对路径、字节数、SHA-256、存储方式及 LDSF 下载链接。4 个 LDSF 均已发布；GitHub 附件 SHA-256 与本地原始文件清单逐一核对一致。
 
 本次整理不包括 TXT、有限元 ODB/CAE、论文、算法及后处理结果。原始 UNV 内容保持不变。未擅自指定数据开放许可；使用与再分发许可请联系仓库所有者。

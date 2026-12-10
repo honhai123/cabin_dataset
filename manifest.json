@@ -1,0 +1,78 @@
+{
+  "generated_on": "2026-12-10",
+  "description": "Non-TXT source inventory; LDSF release assets pending upload",
+  "files": [
+    {
+      "path": "band_20_1000/run_1/frequency_signal/pinyu_1000_1.unv",
+      "bytes": 831507,
+      "sha256": "3aca8c2c5b4b45f0f26787888d442fb364913b40b66acfd1c03013e09f2a9034",
+      "storage": "git"
+    },
+    {
+      "path": "band_20_1000/run_1/frequency_signal/pinyu_1000_C_1.unv",
+      "bytes": 15531,
+      "sha256": "5728984eea35dd705277c2112f2ff69354e51aeb8fb226b384c92ebf3923c879",
+      "storage": "git"
+    },
+    {
+      "path": "band_20_1000/run_1/time_signal/Random_Y_1.ldsf",
+      "bytes": 251023360,
+      "sha256": "0953135ca905fcca777589a877b73a7ce9506df499f448a93fc6f276218e8cb0",
+      "storage": "release"
+    },
+    {
+      "path": "band_20_1000/run_2/frequency_signal/pinyu_1000_2.unv",
+      "bytes": 831507,
+      "sha256": "0568747b105b5991cdfc45240f84053ae27f544f8fb95467a42d59534a14aafd",
+      "storage": "git"
+    },
+    {
+      "path": "band_20_1000/run_2/frequency_signal/pinyu_1000_C_2.unv",
+      "bytes": 15531,
+      "sha256": "4f833cfee59cbfb33aded38314449723211c55044324742b4006a0731cf9d476",
+      "storage": "git"
+    },
+    {
+      "path": "band_20_1000/run_2/time_signal/Random_Y_2.ldsf",
+      "bytes": 251023360,
+      "sha256": "905474cf59771cd2d76f818af22de1663bd62c7bc19d52c1f6e7ffe6eb924773",
+      "storage": "release"
+    },
+    {
+      "path": "band_20_2000/run_1/frequency_signal/pinyu_2000_1.unv",
+      "bytes": 1584997,
+      "sha256": "1bc5bd01964f626e18f896caa4948331c75de0228fc198880205c26b969a3545",
+      "storage": "git"
+    },
+    {
+      "path": "band_20_2000/run_1/frequency_signal/pinyu_2000_C_1.unv",
+      "bytes": 28867,
+      "sha256": "2c0ad3e4d341fdbf2925a57825fd92e28ef64b6d1bc2761acd43475917302aea",
+      "storage": "git"
+    },
+    {
+      "path": "band_20_2000/run_1/time_signal/Random_Y_3.ldsf",
+      "bytes": 541777920,
+      "sha256": "f44b40a66ac8cb532e6e9d62949296dd2eaed6031832a5e272de702f606699f8",
+      "storage": "release"
+    },
+    {
+      "path": "band_20_2000/run_2/frequency_signal/pinyu_2000_2.unv",
+      "bytes": 1584997,
+      "sha256": "2443e260a993ce641583c839dc6935ed73a65d826c2e66a9dce19c4a3501c039",
+      "storage": "git"
+    },
+    {
+      "path": "band_20_2000/run_2/frequency_signal/pinyu_2000_C_2.unv",
+      "bytes": 28867,
+      "sha256": "a6144fa1a0aaa8b580471825e53408cd4195900c04a4a3416a4eb36a25875a0e",
+      "storage": "git"
+    },
+    {
+      "path": "band_20_2000/run_2/time_signal/Random_Y_4.ldsf",
+      "bytes": 497332224,
+      "sha256": "e0777cfbb101996a1653dc542efd202c2ef9667266a23839be31bf8cc84d6a56",
+      "storage": "release"
+    }
+  ]
+}

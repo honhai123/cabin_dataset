@@ -1,6 +1,6 @@
 {
   "generated_on": "2026-12-10",
-  "description": "Non-TXT source inventory; LDSF release assets pending upload",
+  "description": "Non-TXT source inventory; UNV files in Git and LDSF assets published in release v1.0.0",
   "files": [
     {
       "path": "band_20_1000/run_1/frequency_signal/pinyu_1000_1.unv",
@@ -18,7 +18,10 @@
       "path": "band_20_1000/run_1/time_signal/Random_Y_1.ldsf",
       "bytes": 251023360,
       "sha256": "0953135ca905fcca777589a877b73a7ce9506df499f448a93fc6f276218e8cb0",
-      "storage": "release"
+      "storage": "release",
+      "url": "https://github.com/honhai123/cabin_dataset/releases/download/v1.0.0/Random_Y_1.ldsf",
+      "status": "published",
+      "sha256_verified_against_release": true
     },
     {
       "path": "band_20_1000/run_2/frequency_signal/pinyu_1000_2.unv",
@@ -36,7 +39,10 @@
       "path": "band_20_1000/run_2/time_signal/Random_Y_2.ldsf",
       "bytes": 251023360,
       "sha256": "905474cf59771cd2d76f818af22de1663bd62c7bc19d52c1f6e7ffe6eb924773",
-      "storage": "release"
+      "storage": "release",
+      "url": "https://github.com/honhai123/cabin_dataset/releases/download/v1.0.0/Random_Y_2.ldsf",
+      "status": "published",
+      "sha256_verified_against_release": true
     },
     {
       "path": "band_20_2000/run_1/frequency_signal/pinyu_2000_1.unv",
@@ -54,7 +60,10 @@
       "path": "band_20_2000/run_1/time_signal/Random_Y_3.ldsf",
       "bytes": 541777920,
       "sha256": "f44b40a66ac8cb532e6e9d62949296dd2eaed6031832a5e272de702f606699f8",
-      "storage": "release"
+      "storage": "release",
+      "url": "https://github.com/honhai123/cabin_dataset/releases/download/v1.0.0/Random_Y_3.ldsf",
+      "status": "published",
+      "sha256_verified_against_release": true
     },
     {
       "path": "band_20_2000/run_2/frequency_signal/pinyu_2000_2.unv",
@@ -72,7 +81,11 @@
       "path": "band_20_2000/run_2/time_signal/Random_Y_4.ldsf",
       "bytes": 497332224,
       "sha256": "e0777cfbb101996a1653dc542efd202c2ef9667266a23839be31bf8cc84d6a56",
-      "storage": "release"
+      "storage": "release",
+      "url": "https://github.com/honhai123/cabin_dataset/releases/download/v1.0.0/Random_Y_4.ldsf",
+      "status": "published",
+      "sha256_verified_against_release": true
     }
-  ]
+  ],
+  "release_url": "https://github.com/honhai123/cabin_dataset/releases/tag/v1.0.0"
 }
